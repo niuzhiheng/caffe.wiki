@@ -7,3 +7,5 @@ The official Linux version is well supported by the Caffe community with frequen
 One may start with this windows porting, if you quite rely on visual studio as your favorite IDE. Once you become familiar with Caffe, you'd better deploy from the official branches.
 
 For general discussions which are irrelevant to windows porting, I suggest you post the questions on the [official Caffe website](https://github.com/BVLC/caffe) from where this fork derived. You may get more valuable help instantly from there.
+
+It is quite often that people ask about how to build this port using other versions of Visual Studio, e.g. VS2010 or VS2013. I have to say it is not easy to do this. However, I find this [post](https://initialneil.wordpress.com/2015/01/11/build-caffe-in-windows-with-visual-studio-2013-cuda-6-5-opencv-2-4-9/) recently. @initialneil, thanks for sharing.
